@@ -3,9 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/manoj-borse/"><img src="cards/btn-linkedin.svg" height="44" alt="Connect on LinkedIn"></a>
   &nbsp;
-  <a href="https://github.com/MBorse29?tab=repositories"><img src="cards/btn-github.svg" height="44" alt="Browse my repos"></a>
-  <!-- TO FILL: add an email button only if you want your email public:
-  <a href="mailto:YOUR_EMAIL"><img src="cards/btn-email.svg" height="44" alt="Email"></a> -->
+  <a href="mailto:manojborse29@gmail.com"><img src="cards/btn-email.svg" height="44" alt="Email me at manojborse29@gmail.com"></a>
 </p>
 
 <br>

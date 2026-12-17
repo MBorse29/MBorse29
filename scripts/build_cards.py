@@ -219,7 +219,7 @@ def pill(label, primary, icon):
 
 BUTTONS = [
     ("linkedin", "Connect on LinkedIn", True, lambda x, y: li_mark(x, y)),
-    ("github", "Browse my repos", False, lambda x, y: logo("github", x, y, 22, TEXT)),
+    ("email", "Email me", False, lambda x, y: logo("gmail", x, y + 1, 22, "#EA4335")),
 ]
 
 
