@@ -395,7 +395,7 @@ def footer():
 
 
 def main():
-    write("hero.svg", hero())
+    write("hero-v2.svg", hero())
     for key, label, primary, icon in BUTTONS:
         write(f"btn-{key}.svg", pill(label, primary, icon))
     for key, title, sub in HEADERS:
