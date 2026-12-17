@@ -1,32 +1,53 @@
-
-<h2 align="center">
-<i>
-Hi, I am <b> Manoj Borse.
-</b>
-</i>
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h2>
+<a href="https://www.linkedin.com/in/manoj-borse/"><img src="cards/hero.svg" width="100%" alt="Manoj Borse. Senior Frontend Engineer. Fast. Accessible. Built to scale. 10+ years of React and TypeScript, based in Pune, India."></a>
 
 <p align="center">
-
-![](https://readme-typing-svg.herokuapp.com?font=Dancing+Script&size=40&duration=4000&background=F7FDFF00&center=true&multiline=true&height=245&width=500&lines=Front-End+Developer+...;9%2B%20years+of+hands-on+experience.;Love+to+learn+new+technologies!+)
-
+  <a href="https://www.linkedin.com/in/manoj-borse/"><img src="cards/btn-linkedin.svg" height="44" alt="Connect on LinkedIn"></a>
+  &nbsp;
+  <a href="https://github.com/MBorse29?tab=repositories"><img src="cards/btn-github.svg" height="44" alt="Browse my repos"></a>
+  <!-- TO FILL: add an email button only if you want your email public:
+  <a href="mailto:YOUR_EMAIL"><img src="cards/btn-email.svg" height="44" alt="Email"></a> -->
 </p>
 
- 
-##  🛠️ My support system
+<br>
 
-### 👨‍💻 Programming languages
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/h-highlights-dark.svg"><img src="cards/h-highlights-light.svg" width="100%" alt="Highlights. A few numbers from ten years of shipping."></picture>
 
-<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript%20-%23F7DF1E.svg?logo=JavaScript&logoColor=black" /> <img alt="HTML5" src="https://img.shields.io/badge/HTML5%20-%23E34F26.svg?logo=HTML5&logoColor=white"> <img alt="CSS3" src="https://img.shields.io/badge/CSS3%20-%231572B6.svg?logo=CSS3&logoColor=white"> <img alt="Typescript" src="https://img.shields.io/badge/Typescript%20-%233178C6.svg?logo=Typescript&logoColor=white">
+<img src="cards/highlights.svg" width="100%" alt="35% better Core Web Vitals on Pattern's e-commerce storefronts. 10+ years shipping React. WCAG 2.1 AA accessibility on key shopping flows. 3 products running on one shared React UI library. 3+ engineers mentored.">
 
+<br><br>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/h-work-dark.svg"><img src="cards/h-work-light.svg" width="100%" alt="Selected work. Products people use every day."></picture>
 
-### 🧮 Frameworks and libraries
+<img src="cards/work.svg" width="100%" alt="Storefronts at Pattern: direct-to-consumer e-commerce, 35% better Web Vitals. Warehouse ops at Pattern: pick, pack and batch tracking. Design system at DB Xento: one UI kit for three products, in Storybook. Offline POS at Paragyte: billing that works offline, with QR scans and printed receipts.">
 
-<img alt="React JS" src="https://img.shields.io/badge/React JS%20-%2361DAFB.svg?logo=React&logoColor=black"> <img alt="Jest" src="https://img.shields.io/badge/Jest%20-%23C21325.svg?logo=Jest&logoColor=white"> <img alt="Redux" src="https://img.shields.io/badge/Redux%20-%23764ABC.svg?logo=Redux&logoColor=white"> <img alt="Redux-Saga" src="https://img.shields.io/badge/Redux_Saga%20-%23999999.svg?logo=Redux-Saga&logoColor=white"> <img alt="React Query" src="https://img.shields.io/badge/React Query%20-%23FF4154.svg?logo=React Query&logoColor=white"> <img alt="React Router" src="https://img.shields.io/badge/React Router%20-%23CA4245.svg?logo=React Router&logoColor=white">
+<p><sub>These were built at work, so the code is private.</sub></p>
 
+<details>
+<summary><b>More projects</b></summary>
+<br>
 
-### 💻 Softwares and tools
+| Project | What it is | Links |
+|---|---|---|
+| **Candidates MCP** | An MCP server that lets AI assistants list, search and filter job candidates. Built with Node.js and the MCP SDK. | [Code](https://github.com/MBorse29/Candidates-MCP) |
+| **WebSocket Chat** | A real-time chat that shows how WebSockets connect many users at once. Built with React, Vite, Node.js and ws. | [Code](https://github.com/MBorse29/websocket-chat) |
+| **PDFTron Converter** | A PDFTron viewer and converter set up with Webpack. | [Code](https://github.com/MBorse29/pdfTron-converter) |
 
-<img alt="GIT" src="https://img.shields.io/badge/GIT%20-%23F05032.svg?logo=GIT&logoColor=white"> <img alt="NPM" src="https://img.shields.io/badge/NPM%20-%23CB3837.svg?logo=NPM&logoColor=white"> <img alt="Yarn" src="https://img.shields.io/badge/Yarn%20-%232C8EBB.svg?logo=Yarn&logoColor=white"> <img alt="Webpack" src="https://img.shields.io/badge/Webpack%20-%238DD6F9.svg?logo=Webpack&logoColor=black"> <img alt="Bitbucket" src="https://img.shields.io/badge/Bitbucket%20-%230052CC.svg?logo=Bitbucket&logoColor=white"> <img alt="Sourcetree" src="https://img.shields.io/badge/Sourcetree%20-%230052CC.svg?logo=Sourcetree&logoColor=white">
+</details>
+
+<br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/h-journey-dark.svg"><img src="cards/h-journey-light.svg" width="100%" alt="The journey. Three companies. One craft."></picture>
+
+<img src="cards/journey.svg" width="100%" alt="Senior Software Engineer at Pattern, 2022 to 2026. JavaScript Developer at DB Xento Systems, now Entrata, 2018 to 2022. Software Engineer at Paragyte Technologies, 2016 to 2018. PG Diploma in Advanced Computing from CDAC, IACSD Pune, 2016. B.E. in Computer Engineering from Savitribai Phule Pune University, 2011 to 2015.">
+
+<br><br>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="cards/h-toolkit-dark.svg"><img src="cards/h-toolkit-light.svg" width="100%" alt="The toolkit. What I reach for to ship."></picture>
+
+<img src="cards/toolkit.svg" width="100%" alt="React, TypeScript, Next.js, JavaScript, HTML5, CSS, Sass, Redux Toolkit, Redux-Saga, React Query, Zustand, Tailwind CSS, styled-components, Material UI, Jest, Testing Library, Storybook, Webpack, Vite, pnpm, ESLint, GitHub Actions, Node.js, Express, CouchDB, Copilot, Cursor, Prettier.">
+
+<br><br>
+
+<a href="https://www.linkedin.com/in/manoj-borse/"><img src="cards/footer.svg" width="100%" alt="Let's build something great. Based in Pune, India. Available to join right away. Message me on LinkedIn."></a>
+
+<p align="center"><sub>Every image here is an SVG drawn by <a href="scripts/build_cards.py">scripts/build_cards.py</a>.</sub></p>
