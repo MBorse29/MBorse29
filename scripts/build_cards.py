@@ -11,7 +11,7 @@ who turn motion off.
     STATIC=1 python3 scripts/build_cards.py  # no entrance motion
 
 Photo: save a square JPG or PNG as assets/photo.jpg (or .png) and run the
-script again. Until then the hero shows an "MB" monogram.
+script again. Without one, the hero card is shorter and has no portrait.
 
 The look is a product page: black ground, big tight type, one blue gradient,
 numbers set large with a few words under them.
@@ -168,29 +168,34 @@ def photo_path():
 
 
 def hero():
-    H = 600
-    cx, cy, r = W / 2, 150, 78
+    """With a photo: portrait on top. Without one: no empty circle, just the type."""
+    p = photo_path()
+    cx = W / 2
+    top = 260 if p else 40          # how far the text block sits below the top
+    H = 600 if p else 380
+    cy, r = 150, 78
     defs = ('<radialGradient id="glow"><stop offset="0" stop-color="#2997FF" stop-opacity=".45"/>'
             '<stop offset=".55" stop-color="#6366F1" stop-opacity=".12"/>'
             '<stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>'
             f'<clipPath id="pc"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath>')
-    p = photo_path()
     if p:
         mime = "image/png" if p.suffix == ".png" else "image/jpeg"
-        face = (f'<image x="{cx - r}" y="{cy - r}" width="{2 * r}" height="{2 * r}" href="data:{mime};base64,{b64(p)}" '
-                f'preserveAspectRatio="xMidYMid slice" clip-path="url(#pc)"/>')
+        portrait = (f'<circle cx="{cx}" cy="{cy}" r="190" fill="url(#glow)"/>'
+                    f'<image x="{cx - r}" y="{cy - r}" width="{2 * r}" height="{2 * r}" href="data:{mime};base64,{b64(p)}" '
+                    f'preserveAspectRatio="xMidYMid slice" clip-path="url(#pc)"/>'
+                    f'<circle cx="{cx}" cy="{cy}" r="{r + 6}" fill="none" stroke="url(#g)" stroke-width="2"/>')
+        head = rise(portrait, .05)
     else:
-        face = (f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{TILE_HI}"/>'
-                + text(cx, cy + 19, "MB", 54, "url(#g)", 700, "middle", -0.02))
-    portrait = (f'<circle cx="{cx}" cy="{cy}" r="190" fill="url(#glow)"/>' + face
-                + f'<circle cx="{cx}" cy="{cy}" r="{r + 6}" fill="none" stroke="url(#g)" stroke-width="2"/>')
+        # a soft blue glow behind the name in place of the portrait
+        head = f'<ellipse cx="{cx}" cy="{top + 40}" rx="360" ry="170" fill="url(#glow)" opacity=".8"/>'
+    y = top
     body = (
-        rise(portrait, .05)
-        + rise(text(cx, 334, NAME, fit(NAME, 76, W - 120, -0.03, True), TEXT, 700, "middle", -0.03), .15)
-        + rise(text(cx, 390, ROLE, fit(ROLE, 38, W - 140, -0.02, True), "url(#g)", 600, "middle", -0.02), .25)
-        + rise(text(cx, 450, TAGLINE, 26, BODY, 500, "middle", -0.01), .4)
-        + rise(f'<rect x="{cx - 230}" y="496" width="460" height="1" fill="{LINE}"/>'
-               + text(cx, 538, META, 17, MUTED, 500, "middle", 0.01), .55)
+        head
+        + rise(text(cx, y + 74, NAME, fit(NAME, 76, W - 120, -0.03, True), TEXT, 700, "middle", -0.03), .15)
+        + rise(text(cx, y + 130, ROLE, fit(ROLE, 38, W - 140, -0.02, True), "url(#g)", 600, "middle", -0.02), .25)
+        + rise(text(cx, y + 190, TAGLINE, 26, BODY, 500, "middle", -0.01), .4)
+        + rise(f'<rect x="{cx - 230}" y="{y + 236}" width="460" height="1" fill="{LINE}"/>'
+               + text(cx, y + 278, META, 17, MUTED, 500, "middle", 0.01), .55)
     )
     fdefs, card = frame(W, H, "hc", body)
     return svg(W, H, card, f"{NAME}. {ROLE}. {TAGLINE} {META}.", defs=defs + fdefs)
